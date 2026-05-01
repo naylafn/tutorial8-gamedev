@@ -2,7 +2,7 @@ extends CharacterBody2D
 
 const UP = Vector2(0, -1)
 
-@export var speed: int = -400
+@export var speed: int = -300
 @export var gravity: int = 1200
 
 

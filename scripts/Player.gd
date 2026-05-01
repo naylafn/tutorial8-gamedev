@@ -1,8 +1,8 @@
 extends CharacterBody2D
 
 const UP = Vector2(0, -1)
-const ACCELERATION = 400.0
-const DECELERATION = 400.0
+const ACCELERATION = 200.0
+const DECELERATION = 200.0
 
 @export var speed: float = 400
 @export var gravity: int = 1400
